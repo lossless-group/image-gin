@@ -122,7 +122,7 @@ export class CurrentFileModal extends Modal {
     private renderPromptSection(containerEl: HTMLElement): void {
         const section = containerEl.createDiv('image-gin-section');
         const header = section.createDiv('image-gin-section-header');
-        header.createSpan({ text: 'Image Prompt' });
+        header.createSpan({ text: 'Image prompt' });
 
         const content = section.createDiv('image-gin-section-content');
         
@@ -144,7 +144,7 @@ export class CurrentFileModal extends Modal {
         const section = containerEl.createDiv('image-gin-section');
         const header = section.createDiv('image-gin-section-header');
         header.addClass('image-gin-row');
-        header.createSpan({ text: 'Image Sizes' });
+        header.createSpan({ text: 'Image sizes' });
 
         const masterWrap = header.createDiv();
         masterWrap.addClass('image-gin-row-tight');
@@ -207,7 +207,7 @@ export class CurrentFileModal extends Modal {
     private renderStyleSection(containerEl: HTMLElement): void {
         const section = containerEl.createDiv('image-gin-section');
         const header = section.createDiv('image-gin-section-header');
-        header.createSpan({ text: 'Style Configuration' });
+        header.createSpan({ text: 'Style configuration' });
 
         const content = section.createDiv('image-gin-section-content');
         
@@ -258,7 +258,7 @@ export class CurrentFileModal extends Modal {
     private renderFrontmatterSection(containerEl: HTMLElement): void {
         const section = containerEl.createDiv('image-gin-section');
         const header = section.createDiv('image-gin-section-header');
-        header.createSpan({ text: 'Frontmatter Options' });
+        header.createSpan({ text: 'Frontmatter options' });
 
         const content = section.createDiv('image-gin-section-content');
         
@@ -406,7 +406,7 @@ export class CurrentFileModal extends Modal {
             });
         } catch (error) {
             logger.error('Error updating frontmatter:', error);
-            throw new Error('Failed to update frontmatter');
+            throw new Error('Failed to update frontmatter', { cause: error });
         }
     }
 

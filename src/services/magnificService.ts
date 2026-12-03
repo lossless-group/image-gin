@@ -73,7 +73,7 @@ export class MagnificService {
             return withHttpsImages(response.json as MagnificSearchResult);
         } catch (error) {
             logger.error('Magnific API error:', error);
-            throw new Error(`Failed to search images: ${error instanceof Error ? error.message : 'Unknown error'}`);
+            throw new Error(`Failed to search images: ${error instanceof Error ? error.message : 'Unknown error'}`, { cause: error });
         }
     }
 }

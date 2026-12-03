@@ -36,3 +36,6 @@ log.json
 
 # Magnific search thumbnails, cached at runtime
 cache/
+
+# Settings backups can hold API keys
+*.bak

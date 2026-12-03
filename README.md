@@ -102,7 +102,7 @@ Each integration is optional and independent. Enable only what you use. Every se
 The ImageKit upload folder accepts `{YYYY}`, `{MM}`, and `{DD}`, filled in with the upload date. For example, `/images/{YYYY}-{MM}`.
 
 ![Image Gin Demo GIF: Settings Page for Image Gin](https://i.imgur.com/snCuXt6.gif)
-*Settings as of 0.2.x. In 0.3.0 the same settings are grouped into searchable sections.*
+*This recording shows 0.2. Since 0.3.0, the same settings are in searchable groups.*
 
 ## 🖼️ Usage
 
@@ -139,6 +139,12 @@ Image Gin reads from and writes to a small set of keys in your note's frontmatte
 | `<size key>` (e.g. `banner_image`) | Convert to remote | Recraft + Ideogram | Path to the generated image for each selected size. Custom sizes use their own key (e.g. `banner_image_taller`); "Convert local images to remote" uploads those too and writes the CDN URL back to the same key |
 
 # Releases
+
+**0.3.2** — 2026-12-02
+- Building the source now gives the same `main.js` we release. Labels follow Obsidian's style. No features changed. [Notes](changelog/releases/0.3.2.md)
+
+**0.3.1** — 2026-11-06
+- Faster Magnific searches, fewer cached thumbnails, and secure image links. [Notes](changelog/releases/0.3.1.md)
 
 **0.3.0** — 2026-10-06 · requires Obsidian 1.13
 - Recraft V4.1 and the full current model lineup, including V4 Styles.
@@ -205,7 +211,7 @@ Then run `pnpm dev`. Reload the plugin to pick up new builds: toggle it off and 
 
 **Releasing.** Bump `manifest.json`, `package.json`, and `versions.json` together (three-part semver), write `changelog/releases/<version>.md`, and push a tag with no `v` prefix (for example `0.3.0`). `.github/workflows/release.yml` then builds, attests, and publishes the release with those notes.
 
-Image Gin is part of [The Lossless Group](https://lossless.group)'s plugin family, with [Cite Wide](https://community.obsidian.md/plugins/cite-wide), [Perplexed](https://community.obsidian.md/plugins/perplexed), and [Metafetch](https://community.obsidian.md/plugins/metafetch). Each one installs and works on its own.
+Image Gin is part of [The Lossless Group](https://lossless.group)'s plugin family, with [Cite Wide](https://community.obsidian.md/plugins/cite-wide), [Perplexed](https://community.obsidian.md/plugins/perplexed), [Metafetch](https://community.obsidian.md/plugins/metafetch), and [Stenographer](https://github.com/lossless-group/stenographer). Each one installs and works on its own.
 
 ## 📝 License
 

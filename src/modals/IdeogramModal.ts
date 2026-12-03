@@ -136,7 +136,7 @@ export class IdeogramModal extends Modal {
     private renderPromptSection(containerEl: HTMLElement): void {
         const section = containerEl.createDiv('image-gin-section');
         const header = section.createDiv('image-gin-section-header');
-        header.createSpan({ text: 'Image Prompt — Subject Matter' });
+        header.createSpan({ text: 'Image prompt — subject matter' });
 
         const content = section.createDiv('image-gin-section-content');
         const helpText = content.createEl('p', {
@@ -161,7 +161,7 @@ export class IdeogramModal extends Modal {
     private renderResolvedPromptSection(containerEl: HTMLElement): void {
         const section = containerEl.createDiv('image-gin-section');
         const header = section.createDiv('image-gin-section-header');
-        header.createSpan({ text: 'Resolved Prompt Preview' });
+        header.createSpan({ text: 'Resolved prompt preview' });
 
         const content = section.createDiv('image-gin-section-content');
 
@@ -200,7 +200,7 @@ export class IdeogramModal extends Modal {
         const section = containerEl.createDiv('image-gin-section');
         const header = section.createDiv('image-gin-section-header');
         header.addClass('image-gin-row');
-        header.createSpan({ text: 'Image Sizes' });
+        header.createSpan({ text: 'Image sizes' });
 
         const masterWrap = header.createDiv();
         masterWrap.addClass('image-gin-row-tight');
@@ -262,7 +262,7 @@ export class IdeogramModal extends Modal {
     private renderOverridesSection(containerEl: HTMLElement): void {
         const section = containerEl.createDiv('image-gin-section');
         const header = section.createDiv('image-gin-section-header');
-        header.createSpan({ text: 'Per-call Overrides' });
+        header.createSpan({ text: 'Per-call overrides' });
 
         const content = section.createDiv('image-gin-section-content');
 
@@ -320,7 +320,7 @@ export class IdeogramModal extends Modal {
     private renderFrontmatterSection(containerEl: HTMLElement): void {
         const section = containerEl.createDiv('image-gin-section');
         const header = section.createDiv('image-gin-section-header');
-        header.createSpan({ text: 'Frontmatter Options' });
+        header.createSpan({ text: 'Frontmatter options' });
 
         const content = section.createDiv('image-gin-section-content');
         new Setting(content)

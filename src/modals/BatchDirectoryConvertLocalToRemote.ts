@@ -147,7 +147,7 @@ export class BatchDirectoryConvertLocalToRemote extends Modal {
             attr: { checked: 'true' }
         });
         
-        selectAllLabel.createSpan({ text: 'Select All' });
+        selectAllLabel.createSpan({ text: 'Select all' });
         
         this.selectAllCheckbox.addEventListener('change', () => {
             const isChecked = this.selectAllCheckbox?.checked || false;
