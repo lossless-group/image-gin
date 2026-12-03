@@ -4,7 +4,6 @@ import { builtinModules as builtins } from 'node:module';
 
 const banner = `/*
  * Image Gin Plugin for Obsidian
- * Generated: ${new Date().toISOString()}
  * Build: ${process.env.NODE_ENV || 'development'}
  */`;
 
